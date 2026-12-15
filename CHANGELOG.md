@@ -1,10 +1,10 @@
 # Loot Codex changelog
 
-## Unreleased — WoW Forever test builds
+## 3.0.0 — WoW Forever
 
 **15 December 2026 · Based on Coldnova’s 2.2.1 · Interface 16001**
 
-These entries cover the local Forever patches in newest-first order. The addon version remains 2.2.1.
+This release includes the Forever compatibility and performance updates, expanded loot lists, and the target-frame tooltip fix.
 
 ### Target-frame tooltip refresh
 
@@ -36,4 +36,4 @@ These entries cover the local Forever patches in newest-first order. The addon v
 
 Simulated tests covered 500 consecutive unit tooltip rebuilds without missing or duplicate loot lines. The Unliving Resident test displayed all seven matching drops after pressing Alt. Database comparison, scrolling, quest and price-refresh checks also passed.
 
-**Pending in-game verification** — Hover over the target portrait and name on WoW Forever. Check that the tooltip stays steady through repeated updates and that Alt opens the full list.
+The final Forever build was also confirmed working in-game.

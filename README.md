@@ -1,6 +1,6 @@
 # Loot Codex for WoW Forever
 
-**Version 2.2.1 · Forever test build · Interface 16001**
+**Version 3.0.0 · WoW Forever · Interface 16001**
 
 Hover over a creature or lootable object to see what it can drop. Loot Codex includes a local loot database, so you can look up drops without importing individual NPCs.
 
@@ -47,4 +47,4 @@ Drop rates describe probabilities. A 95% kill estimate still leaves a 5% chance 
 
 ## Credits
 
-Original addon by **Coldnova**. The addon manifest credits [Wowhead Forever](https://www.wowhead.com/forever) for loot data. See [CHANGELOG.md](CHANGELOG.md) for the Forever test changes.
+Original addon by **Coldnova**. The addon manifest credits [Wowhead Forever](https://www.wowhead.com/forever) for loot data. See [CHANGELOG.md](CHANGELOG.md) for the release notes.
