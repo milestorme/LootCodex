@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Loot Codex
+## Author: Coldnova
+## Version: 2.2.1
+## Notes: Displays loot tables for targeted mobs. Use /lc with a mob targeted.
+## X-Credits: Loot data from wowhead.com/forever
+## SavedVariables: LootCodexSettings
+
+LootCodexDB_Objects.lua
+LootCodexDB_Forever.lua
+LootCodex.lua
+LootCodex_Farm.lua
